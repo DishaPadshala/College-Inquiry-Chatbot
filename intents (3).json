@@ -1,0 +1,553 @@
+ {
+  "intents": [
+    {
+           "tag": "greeting",
+           "patterns": [
+                  "Hi",
+                  "how are you",
+                  "Is anyone there?",
+                  "Hello",
+                  "Good day",
+                  "What's up",
+                  "heyy",
+                  "Whatsup",
+                  "Whats up"
+           ],
+
+           "responses":[
+                  "Hello",
+                  "Good to see you Again!",
+                  "Hi there,how can I help?"
+           ],
+
+           "context_set": ""
+    },
+
+    {
+           "tag": "goodbye",
+           "patterns": [
+                  "cya",
+                  "see you",
+                  "bye bye",
+                  "see you later",
+                  "Good bye",
+                  "I am Leaving",
+                  "Bye",
+                  "Have a Good day",
+                  "talk to you later",
+                  "gtg",
+                  "I got to go",
+                  "tyy!"
+           ],
+
+           "responses":[
+                  "Sad to see you go:(",
+                  "Talk to you later",
+                  "Goodbye!",
+                  "Come back soon"
+           ],
+
+           "context_set": ""
+    },
+
+    {
+           "tag": "Charusat",
+           "patterns": [
+                  "tell me about Charusat ",
+                  "give me information about charusat",
+                  "history of Charusat",
+                  "about Charusat",
+                  "Ranking of Charusat",
+                  "information of Charusat",
+                  "rank of Charusat"
+           ],
+
+           "responses":[
+                  "Charotar University of Science and Technology(CHARUSAT) is established under the Gujarat Act No. 8 of 1995, Government of Gujarat. University Grants Commission (UGC) has empowered CHARUSAT to award Degrees under Section 22 of UGC Act 1956.Earlier campus was known as Education Campus Changa until 2009.CHARUSAT was accredited with grade A+ by NAAC in 2022.MOre information visit our website https://www.charusat.ac.in/ "
+           ],
+
+           "context_set": ""
+    },
+
+    {
+           "tag": "hours",
+           "patterns": [
+                  "timing of college",
+                  "what is college timing",
+                  "working days",
+                  "when are you guys open",
+                  "what are your hours",
+                  "hours of operation",
+                  "when is the college open",
+                  "college timing",
+                  "what about college timing",
+                  "is college open on saturday",
+                  "tell something about college timing",
+                  "what is the college hours",
+                  "when should i come to college",
+                  "when should i attend college",
+                  "what is my college time",
+                  "college timing",
+                  "timing college"
+           ],
+
+           "responses":[
+                  "College is open 9am-5pm Monday-Saturday!\n First and Third Saturday is holiday;)"
+           ],
+
+           "context_set": ""
+    },
+
+    {
+           "tag": "CS HOD",
+           "patterns": [
+                  "Who is the HOD of CS department?",
+                  "Who is the Head of the department in CS department?",
+                  "Who is the Head of the department of Computer Science?",
+                  "What is CS HOD name?",
+                  "who is the head of CS department?"
+           ],
+
+           "responses":[
+                  "CS HOD - Professor Dr.Chirag patel",
+                  "The head of CS department is Professor Dr.Chirag patel"
+           ],
+
+           "context_set": ""
+    },
+
+    {
+           "tag": "Principal-Depstar ",
+           "patterns": [
+                  "Who is the principal of depstar?"
+           ],
+
+           "responses":[
+                  "Principal of Depstar is Dr.Amit nayak"
+           ],
+
+           "context_set": ""
+    },
+
+    {
+           "tag": "number",
+           "patterns": [
+                  "more info",
+                  "contact info",
+                  "how to contact college",
+                  "college telephone number",
+                  "college number",
+                  "What is your contact no",
+                  "Contact number?",
+                  "how to call you",
+                  "College phone no?",
+                  "how can i contact you",
+                  "Can i get your phone number",
+                  "how can i call you",
+                  "phone number",
+                  "phone no",
+                  "call"
+           ],
+
+           "responses":[
+                  "You can contact at 02697-265011 or 02697-265021."
+           ],
+
+           "context_set": ""
+    },
+
+    {
+           "tag": "CS or IT",
+           "patterns": [
+                  "What is the difference between IT and CSE?",
+                  "Which is prefereably better IT or CSE?",
+                  "What do they teach in IT?",
+                  "What do they teach in CSE",
+                  "Which branch do companies prefer CSE or IT?",
+                  "it and cse what to choose",
+                  "IT or CSE",
+                  "about IT and CSE?",
+                  "It and cse which is better",
+                  "IT vs CSE?"
+           ],
+
+           "responses":[
+                  "Generally, computer science refers to designing and building computers and computer programs. Information technology, on the other hand, refers to maintaining and troubleshooting those computers and their networks, systems, and databases to ensure they run smoothly."
+           ],
+
+           "context_set": ""
+    },
+
+    {
+           "tag": "courses",
+           "patterns": [
+                  "list of courses",
+                  "list of courses offered",
+                  "list of courses offered in charuusat",
+                  "what are the courses offered in your college?",
+                  "courses?",
+                  "courses offered",
+                  "courses offered in charusat",
+                  "courses you offer",
+                  "branches?",
+                  "courses available at Charusat?",
+                  "branches available at Charusat?",
+                  "what are the courses in charusat?",
+                  "what are branches in charusat?",
+                  "what are courses in charusat?",
+                  "branches available in charusat?",
+                  "can you tell me the courses available in charusat?",
+                  "can you tell me the branches available in charusat?",
+                  "different branches",
+                  "different courses",
+                  "branches available?",
+                  "different departments available",
+                  "different departments",
+                  "certification courses offered certification course",
+                  "training programs",
+                  "training",
+                  "special training"
+           ],
+
+           "responses":[
+                  "CHARUSAT offers various programs, viz., UG, PG, Doctoral, Post-Doctoral, Diploma, Value-added and Executive Development Programs under the tutelage of 9 Institutes, 6 Faculties, and various Centers / Cells.The programs are offered in the allied disciplines of Technology & Engineering, Pharmacy, Computer Applications, Management Studies, Applied Sciences, Nursing, Physiotherapy, and other Paramedical Sciences."
+           ],
+
+           "context_set": ""
+    },
+
+    {
+           "tag": "engineering course",
+           "patterns": [
+                  "list of courses in Engineering",
+                  "list of courses offered in Engineering",
+                  "list of courses offered in charuusat",
+                  "what are the courses offered in Engineering?",
+                  "Engineering course?",
+                  "courses offered in engineering",
+                  "engineering?",
+                  "courses available at Charusat in engineering?",
+                  "programs for engineering",
+                  "what are the programs in engineering?",
+                  "what are programs offered in engineering?",
+                  "engineering courses available in charusat?",
+                  "can you tell me the courses available in engineering?",
+                  "different engineering courses",
+                  "different courses in engineering",
+                  "different departments available in engineering",
+                  "different departments of engineering",
+                  "engineering departments",
+                  "training programs for engineering"
+           ],
+
+           "responses":[
+                  "CHARUSAT offers various Engineering programs like Computer Science and Engineering, Computer engineering, Information Technology, Electronics and Communication Engineering, Artificial Intelligence and Machine Learning, Civil Engineering, Mechenical Engineering.",
+                  "Engineering programs available in Charusat - 1)Computer Science and Engineering, 2)Computer Engineering, 3)Information Technology, 4)Electronics and Communication Engineering, 5)Artificial Intelligence and Machine Learning, 5)Civil Engineering, 6)Mechenical Engineering."
+           ],
+
+           "context_set": ""
+    },
+
+    {
+           "tag": "faculties",
+           "patterns": [
+                  "list of faculties",
+                  "list of faculties offered in charuusat",
+                  "what are the different faculties in your college?",
+                  "faculties?",
+                  "faculties available in Charusat?",
+                  "what are the faculties in charusat?",
+                  "what are the faculties in your University?",
+                  "can you tell me the faculties available in charusat?",
+                  "different faculties",
+                  "faculties available?",
+                  "list of Institutes",
+                  "list of Institutes in charuusat",
+                  "what are the different Institutes in your college?",
+                  "Institutes?",
+                  "Institutes available in Charusat?",
+                  "what are the Institutes in charusat?",
+                  "what are the Institutes in your University?",
+                  "can you tell me the Institutes available in charusat?",
+                  "different Institutes",
+                  "Institutes available?"
+           ],
+
+           "responses":[
+                  "Different Faculties in CHARUSAT are FACULTY OF TECHNOLOGY & ENGINEERING, FACULTY OF PHARMACY, FACULTY OF COMPUTER SCIENCES AND APPLICATIONS, FACULTY OF MANAGEMENT STUDIES, FACULTY OF SCIENCES, FACULTY OF MEDICAL SCIENCES."
+           ],
+
+           "context_set": ""
+    },
+
+    {
+     "tag": "admission",
+     "patterns": [
+            "what is the admission process at charusat?",
+            "Admission process",
+            "admit process",
+            "admitted",
+            "admit",
+            "How to get seat in college",
+            "seat",
+            "seat in college",
+            "NRI category",
+            "eamcet",
+            "Mains",
+            "How can I get into charusat?",
+            "getting into charusat?",
+            "got seat in college?",
+            "what is the process of admission",
+            "what is the admission process",
+            "How to take admission in your college",
+            "What is the process for admission",
+            "admission",
+            "admission process",
+            "process to admit",
+            "admit in college?"
+     ],
+
+     "responses":[
+            "For admission process and requirements, please refer to the official website - https://www.charusat.ac.in/admission/"
+     ],
+
+     "context_set": ""
+    },
+
+    {
+     "tag": "fees",
+     "patterns": [
+            "information about fee",
+            "information on fee",
+            "tell me the fee",
+            "college fee",
+            "fee per semester",
+            "what is the fee of each semester",
+            "what is the fees of each year",
+            "what is fee",
+            "what is the fees",
+            "how much is the fees",
+            "fees for first year",
+            "fees",
+            "about the fees",
+           "tell me something about the fees"
+     ],
+
+     "responses":[
+             "(A)Undergraduate Programmes (B.Tech. Degree)\nB.Tech. (Civil Engineering - CSPIT) - 1,28,000\n B.Tech.(Electrical Engineering - CSPIT) - 1,28,000\nB.Tech.(Electronics & Communication Engineering - CSPIT) - 1,28,000\nB.Tech.(Mechanical Engineering - CSPIT) - 1,28,000\n B.Tech.(Information Technology - CSPIT) - 1,28,000\nB.Tech.(Computer Engineering - CSPIT) - 1,28,000\n B.Tech (Computer Science and Engineering – CSPIT) - 1,28,000\nB.Tech (Computer Science & Engineering – Artificial Intelligence & Machine Learning – CSPIT) - 1,28,000 \nB.Tech(Information Technology - DEPSTAR) - 98,000\nB.Tech (Computer Science and Engineering(DEPSTAR - 98,000\nB.Tech (Computer Engineering – DEPSTAR) - 98,000 \n(B)Postgraduate Programme (M. Tech. Degree)\nM.Tech.(Mechanical Engineering[Advanced Manufacturing Technology]) - 1,59,000\n M.Tech.(Mechanical Engineering [Thermal Engineering]) - 1,59,000\nM.Tech.(Computer Engineering) - 1,59,000\nM.Tech.(Civil Engineering) - 1,59,000"
+     ],
+
+      "context_set": ""
+
+    },
+    {
+     "tag": "seat",
+     "patterns": [
+            "seats",
+            "how many seats are there for IT and CSE?",
+            "how about the seat",
+            "seats available",
+            "what about available seats",
+            "seats available for cse",
+            "seats available for it",
+            "seats available for ce",
+            "how many seats available for cse",
+            "how many seats available for it",
+            "how many seats available for ce"
+     ],
+
+     "responses":[
+             "(A)Undergraduate Programmes (B.Tech. Degree)\nB.Tech. (Civil Engineering - CSPIT) - 60\n B.Tech.(Electrical Engineering - CSPIT) - 30\nB.Tech.(Electronics & Communication Engineering - CSPIT) - 90\nB.Tech.(Mechanical Engineering - CSPIT) - 60\n B.Tech.(Information Technology - CSPIT) - 120\nB.Tech.(Computer Engineering - CSPIT) - 120\n B.Tech (Computer Science and Engineering – CSPIT) - 60\nB.Tech (Computer Science & Engineering – Artificial Intelligence & Machine Learning – CSPIT) - 60 \nB.Tech(Information Technology - DEPSTAR) - 60\nB.Tech (Computer Science and Engineering(DEPSTAR -120\nB.Tech (Computer Engineering – DEPSTAR) - 120 \n(B)Postgraduate Programme (M. Tech. Degree)\nM.Tech.(Mechanical Engineering[Advanced Manufacturing Technology]) - 18\n M.Tech.(Mechanical Engineering [Thermal Engineering]) - 18\nM.Tech.(Computer Engineering) - 18\nM.Tech.(Civil Engineering) - 18"
+     ],
+
+      "context_set": ""
+
+    },
+         {
+                "tag": "Lab facilities",
+                "patterns": [
+                       "What about the Lab facilities?",
+                       "labs",
+                       "available labs",
+                       "available lab facility",
+                       "how many labs are available",
+                       "lab facilities of charusat",
+                       "what lab facility are there"
+                ],
+                "responses": [
+                       "1.MAC LAB \n 2.AR VR LAB \n3.SHOPOS LAB \n 4.IOT LAB \n 5.COE LAB"
+                ],
+                "context_set": ""
+         },
+         {
+                "tag": "hostel facilities",
+                "patterns": [
+                       "What about a hostel?",
+                       "Is there hostel facilities?",
+                       "girls hostel",
+                       "is hostel available",
+                       "charusat hostel",
+                       "in campus hostel",
+                       "hostel"
+                ],
+                "responses": [
+                       "1.Non -Ac :14,000 Rupees 2.Ac : 18,000 Rupees per semester"
+                ],
+                "context_set": ""
+         },
+          {
+                "tag": "Mess facilities",
+                "patterns": [
+                       "What about mess?",
+                       "mess",
+                       "Is there mess facilities?",
+                       "girls mess",
+                       "is mess available",
+                       "charusat mess",
+                       "in campus mess"
+                ],
+                "responses": [
+                       "19,200 Rupees per semester"
+                ],
+                "context_set": ""
+         },
+         {
+                "tag": " company",
+                "patterns": [
+                       " companies?",
+                       "how many company visited this university?",
+                       "which companies visit university",
+                       "which companies come to university",
+                       "which companies visit for placement",
+                       "company visit",
+                       "which companies come to university for placement",
+                       "placement company"
+                ],
+                "responses": [
+                       "1.Amazon 2.TCS 3.Meditab 4.Thomson Reuters 5.Crest Data Systems 6.Sophos 7.Jeavio 8.Tbea 9.Adani 10.Torrent Power 11.Nirma 12.Polycab 13.Einfochips, Sankalp \nSemi-Conductor, Volansys, Evosys, Vvdn, Sanmar, Bosch Rexroth, Burger \nPaints, Asian Paints, Axis Bank, ICICI Bank, Zydus Cadila, Torrent Pharma, \nAlembic Pharma, Mission Pharma, Cadila Healthcare, Aalayam Rehab \nCenter, Bajaj Alliance"
+                ],
+                "context_set": ""
+         },
+          {
+                "tag": "Student Club",
+                "patterns": [
+                       "clubs",
+                       "Ia there any student club?",
+                       "how many student clubs available",
+                       "charusat clubs",
+                       "university club",
+                       "clubs for students",
+                       "are there any clubs in university"
+                ],
+                "responses": [
+                       "Coding club 2.Creativity and inovation club 3.Debate club 4.Entrepreneurship and communication Club 5.Outdoor education 6.Social activity club 7.clutural club 8.Amateur dramatic club 8.Sports club"
+                ],
+                "context_set": ""
+         },
+          {
+                "tag": "Professional Body",
+                "patterns": [
+                       "Professional Body",
+                       "charusat professional bodies",
+                       "any professional bodies available",
+                       "professional bodies of university"
+                ],
+                "responses": [
+                       "1.IEEE(institute of electrical and electronic enginer) 2.CSI(computer socity of india) 3.ACM(association for computing machinery)"
+                ],
+                "context_set": ""
+         },
+
+         {
+                "tag": "ragging",
+                "patterns": [
+                       "What is ragging?",
+                       "Is ragging done in charusat?",
+                       "does any ragging activity happen",
+                       "anti ragging system",
+                       "ragging",
+                       "students face any ragging activities"
+                ],
+                "responses": [
+                       "There is an Anti-ragging Commitee for ragging"
+                ],
+                "context_set":""
+         },
+
+          {
+                "tag": "dresscode",
+                "patterns": [
+                       "What is dresscode?",
+                       "Dresscode?",
+                       "dresscode for charusat",
+                       "any dresscode"
+                ],
+                "responses": [
+                       "There no dreescode But for Nursing department it is there. "
+                ],
+                "context_set": ""
+         },
+         {
+                "tag": "CHARUSAT cell",
+                "patterns": [
+                       "cells",
+                       "different cells",
+                       "charusat cells",
+                       "How many cells in charusat",
+                       "any special cells available"
+                ],
+                "responses": [
+                       "1.Entrepreneurship Development and Incubation Cell(EDIC) 2.University-Industry Interaction Cell(UIIC) 3.CHARUSAT rural education development program(CREDP) 4.Human resource development center(HRDC) 5.Equal opportunity cell ans committee 6.Women development cell 7.Grievance Redressal Cell 8.Cell for prevention of sexual harassment 9.Anti-ragging committee 10.research and development 11.international student cell 12. CHARUAT alumani association 13. Internal complaint committee"
+                ],
+                "context_set":""
+         },
+    {
+                "tag": "Placement Deatails",
+                "patterns": [
+                       "Placement",
+                       "Placement details",
+                       "Placement process",
+                       "Placement information",
+                       "What is placement percentage",
+                       "How many students placed",
+                       "Charusat placement",
+                       "Details about placement",
+                       "Last year placement details",
+                       "What is the highest package",
+                       "What is the average package",
+                       "placement package",
+                       "company package"
+                ],
+                "responses": [
+                       "Total Student of CS,IT and CSE was 222 total.\n Intrested for job : 89 \n Placement :100% \n Highest package-LPA : 38.4\n Average package-LPA : 3.92 \n No.companies visited : 40 "
+                ],
+                "context_set": ""
+         },
+    {
+                "tag": "Eligibility",
+                "patterns": [
+                       "eligibility criteria",
+                       "admission criteria",
+                       "what is the eligibility criteria for admission",
+                       "eligibility criteria for admission",
+                       "admission eligibility criteria"
+                ],
+                "responses": [
+                       "CBSE/ISCE/State board Minimum 45% required in PCM/PCB subjects \nAny student within/outside Gujarat"
+                ],
+                "context_set": ""
+         },
+     {
+                "tag": "other",
+                "patterns": [
+                       "other facilities?",
+                       "other information",
+                       "more information"
+                ],
+                "responses": [
+                       "125 acres of lush green, eco-friendly and vibrant campus\n24x7 free fast and easy Wi-Fi connectivity with 1150 MBPS speed\nState of the art - Cloud Ready Environment & research labs\nWell-researched industry-centric pedagogy\nDistinguished Qualified Faculty \nHi – tech Teaching & Research Labs accessible 24 hours\n Intensive Industrial Exposure through Projects and Industrial Training \nClinical Exposure at CHARUSAT Hospital \nExclusive Fitness Centre, Gymnasium, Indoor and Outdoor Sports Facilities\nMentor – Mentee and Student Well – ness Program\n Hostel Facility with AC & Non – AC Rooms & gym facilities \nAmenities like sports complex, cafeteria, hostels, transport, banking, medical facilities etc. \nFor more information please visit charusat official website - https://www.charusat.ac.in/"
+                ],
+                "context_set": ""
+         }
+  ]
+ }
